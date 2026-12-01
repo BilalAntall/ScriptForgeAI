@@ -1,0 +1,1 @@
+"""ScriptForge AI desktop application."""
